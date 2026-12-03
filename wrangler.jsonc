@@ -6,7 +6,7 @@
     "directory": "./",
     "binding": "ASSETS",
     "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": true
   },
   "kv_namespaces": [
     { "binding": "PLANS", "id": "0907fd63e47549da8dd26a854df5ea9e" }
