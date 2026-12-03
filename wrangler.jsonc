@@ -1,8 +1,14 @@
 {
   "name": "billowing-credit-24e2",
+  "main": "worker.js",
   "compatibility_date": "2026-12-03",
   "assets": {
     "directory": "./",
-    "not_found_handling": "single-page-application"
-  }
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "kv_namespaces": [
+    { "binding": "PLANS", "id": "0907fd63e47549da8dd26a854df5ea9e" }
+  ]
 }
