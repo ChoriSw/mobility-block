@@ -1,0 +1,8 @@
+{
+  "name": "billowing-credit-24e2",
+  "compatibility_date": "2026-12-03",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "single-page-application"
+  }
+}
